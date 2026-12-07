@@ -1,0 +1,1 @@
+{"intake->review": {"by_permit": {"P1": {"ms": 5}, "P2": {"reason": "missing timestamp"}, "P3": {"reason": "negative interval"}}, "excluded": 2, "max_ms": 5, "mean_ms": 5, "min_ms": 5, "valid": 1}, "review->issue": {"by_permit": {"P1": {"ms": 8}, "P2": {"reason": "missing timestamp"}, "P3": {"ms": 6}}, "excluded": 1, "max_ms": 8, "mean_ms": 7, "min_ms": 6, "valid": 2}}

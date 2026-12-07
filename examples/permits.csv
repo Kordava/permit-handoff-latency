@@ -1,0 +1,10 @@
+permit,stage,milliseconds
+P1,review,12
+P2,intake,3
+P1,intake,1
+P1,intake,7
+P1,issue,21
+P1,review,13
+P3,review,18
+P3,intake,20
+P3,issue,24
